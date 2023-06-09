@@ -5,3 +5,4 @@ In true Dante format:
 2. Science allows for exploration of the optimal engineering of systems (i.e. less waste of valuable resources)
 3. Science, like justice, is blind -- ideally, it is also always replicable. 
 
+Also, see here [truism](https://github.com/ammsimmons/gaudi_programs/wiki/Truism)
