@@ -16,3 +16,4 @@ Collection of lab programming references
 
 ## The best parts of Science
 -  [The famous tripartite analysis of science](https://github.com/ammsimmons/gaudi_programs/wiki/The-best-parts-about-science)
+-  [Things that remain true](https://github.com/ammsimmons/gaudi_programs/wiki/Truism)
